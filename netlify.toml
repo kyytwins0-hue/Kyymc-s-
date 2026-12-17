@@ -1,0 +1,12 @@
+# Plain static site: a single self-contained HTML page with all libraries
+# loaded from CDNs. There is no framework, package manager or build step,
+# so Netlify publishes the repository root as-is.
+[build]
+  publish = "."
+  command = ""
+
+# The repository has no index.html, so serve the page at the site root.
+[[redirects]]
+  from = "/"
+  to = "/Kyymc's-Lab.html"
+  status = 200
