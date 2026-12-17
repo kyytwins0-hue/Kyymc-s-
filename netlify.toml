@@ -1,0 +1,12 @@
+# Static site: a single hand-written HTML page with all libraries loaded from CDNs.
+# There is no framework, package manager or build step, so Netlify publishes the
+# repository root as-is.
+[build]
+  publish = "."
+  command = ""
+
+# The page is not named index.html, so serve it at the site root.
+[[redirects]]
+  from = "/"
+  to = "/Kyymc's-Lab.html"
+  status = 200
